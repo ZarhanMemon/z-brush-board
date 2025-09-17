@@ -1,0 +1,19 @@
+/* Hide scrollbar utility for Tailwind */
+.scrollbar-hide::-webkit-scrollbar {
+	display: none;
+}
+.scrollbar-hide {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+@import "tailwindcss";
+
+body {
+	font-family: 'Inter', 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+	background: linear-gradient(135deg, #232526 0%, #414345 100%);
+	min-height: 100vh;
+	margin: 0;
+	color: #f3f4f6;
+}
+

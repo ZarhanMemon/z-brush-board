@@ -1,0 +1,42 @@
+.windows-spinner {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: center;
+  animation: fade 1s linear infinite;
+}
+
+.dot-1 { transform: rotate(0deg) translate(16px) rotate(0deg); animation-delay: 0s; }
+.dot-2 { transform: rotate(45deg) translate(16px) rotate(-45deg); animation-delay: 0.125s; }
+.dot-3 { transform: rotate(90deg) translate(16px) rotate(-90deg); animation-delay: 0.25s; }
+.dot-4 { transform: rotate(135deg) translate(16px) rotate(-135deg); animation-delay: 0.375s; }
+.dot-5 { transform: rotate(180deg) translate(16px) rotate(-180deg); animation-delay: 0.5s; }
+.dot-6 { transform: rotate(225deg) translate(16px) rotate(-225deg); animation-delay: 0.625s; }
+.dot-7 { transform: rotate(270deg) translate(16px) rotate(-270deg); animation-delay: 0.75s; }
+.dot-8 { transform: rotate(315deg) translate(16px) rotate(-315deg); animation-delay: 0.875s; }
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fade {
+  0%, 39%, 100% {
+    opacity: 0.3;
+  }
+  40% {
+    opacity: 1;
+  }
+}
