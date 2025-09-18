@@ -16,7 +16,7 @@ function App() {
   const appId = 1140786289; // Zego app ID
 
   const userid = "zarhan"; // User ID
-  const token = `04AAAAAGjKwOQADK8ElqKENvBW8NICtgCwRe+6M5s/ZZB58s2V8crV0LUkktnGIcTjgDK1Ih0PDu00Oel2+K5Of5YbuO5A7ZP0wkoslRc0StE7S2igngOZhlEI5d/qbW7uIhzO/Kz6aBZbqdTLx2XP4GzsNeyT3rxmqNvVi5PSMJwPD9GI5aMYfpZRvFFV9ZCTwGYArpzhmLYSKzpbg/8xZE8lfIRKFLs/GU2o8q+wtMzcV9LjkyU06HKMJ+BBjoS5KAWzBPW5BRMB`; // Auth token
+  const token = `04AAAAAGjNTzQADNc41a1CACICED3qNgCwqn5jTgzAhbO6i9d5e4xS90+EjBxUIshTWZFEcHhiM7N4Qb01m3WAHWH/yY1xthDbhng0h3xitEqkyPwubOWrxgeYsX+NxpQMP6V/cTpfGgWhd17lWtTmjpNL2MsBpMmvKontl6fr481siEI7sbisC+Qlg3hNtmruTcWkJ0Po2VVOTnnU1pPWYeLPCAihM7MikjkZudqrKQHYN2amjY/6asQfjeYAOsMuBtQb+aTISqkB`; // Auth token
   const roomID = "5642"; // Room ID
   const userName = "zarhan"; // User name
 
